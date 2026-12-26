@@ -7,6 +7,8 @@ export default async function DashboardContent() {
 
   await connection();
 
+  //Session Management
+  // Protected Route
   const session = await auth.api.getSession({
     headers: await headers(),
   });
